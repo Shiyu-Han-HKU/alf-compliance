@@ -9,3 +9,5 @@ Open the site at <https://shiyu-han-hku.github.io/alf-compliance/>. Use the in-a
 From the development repository, run `npm test` and `npm run build`, replace the contents of this repository with the new `dist/` output, refresh the allowlisted files in `downloads/`, review `git diff --stat` and `git status`, then commit and push `main`.
 
 The public repository intentionally excludes source code, tests, Electron files, internal documents, development history and local paths.
+
+Developed as an academic project for HKU MSMK7026.
